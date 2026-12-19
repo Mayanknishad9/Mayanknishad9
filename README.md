@@ -6,6 +6,18 @@
 📧 mayankn051@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/mayanknishad) | 🐙 [GitHub](https://github.com/Mayanknishad9)
 
 ---
+### 🏅 Badges
+<p align="center">
+<a href="https://github.com/keploy/keploy/pull/3369"><img src="docs/badges/keploy-contributor.svg" width="150" alt="Keploy Contributor: merged PR in keploy/keploy" /></a>
+<a href="https://github.com/keploy/keploy/issues/5747"><img src="docs/badges/bug-hunter.svg" width="150" alt="Bug Hunter: reported a gRPC bug in Keploy" /></a>
+<a href="https://github.com/keploy/keploy/discussions/2502"><img src="docs/badges/community-helper.svg" width="150" alt="Community Helper: answered Keploy discussions" /></a>
+</p>
+<p align="center">
+<a href="https://github.com/Mayanknishad9?tab=achievements"><img src="docs/badges/pull-shark.svg" width="170" alt="Pull Shark GitHub achievement" /></a>
+<a href="https://github.com/Mayanknishad9?tab=achievements"><img src="docs/badges/yolo.svg" width="170" alt="YOLO GitHub achievement" /></a>
+<a href="https://github.com/Mayanknishad9?tab=achievements"><img src="docs/badges/quickdraw.svg" width="170" alt="Quickdraw GitHub achievement" /></a>
+</p>
+
 ### 🎮 Fruit Run
 <a href="https://mayanknishad9.github.io/Mayanknishad9/"><img src="docs/fruit-run.svg" alt="Fruit Run: a pixel runner jumps rocks and eats fruit. Click to play the game." width="100%" /></a>
 
