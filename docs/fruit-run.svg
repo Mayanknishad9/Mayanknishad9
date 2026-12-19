@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200" shape-rendering="crispEdges" role="img" aria-label="Fruit Run: a pixel runner jumps rocks and eats fruit. Click to play.">
+  <style>
+    .scroll { animation: scroll 4s linear infinite; }
+    @keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-800px); } }
+    .wall { animation: wall 8s linear infinite; }
+    @keyframes wall { from { transform: translateX(0); } to { transform: translateX(-128px); } }
+    .runner { animation: jump 2s infinite; }
+    @keyframes jump {
+      0%, 22%, 50%, 72%, 100% { transform: translateY(0); animation-timing-function: ease-out; }
+      32%, 82% { transform: translateY(-62px); animation-timing-function: ease-in; }
+    }
+    .eat1 { animation: eat1 4s steps(1) infinite; }
+    @keyframes eat1 { 0%, 15% { opacity: 1; } 16%, 100% { opacity: 0; } }
+    .eat2 { animation: eat2 4s steps(1) infinite; }
+    @keyframes eat2 { 0%, 65% { opacity: 1; } 66%, 100% { opacity: 0; } }
+        .s0 { animation: s0 4s steps(1) infinite; } .s1 { animation: s1 4s steps(1) infinite; } .s2 { animation: s2 4s steps(1) infinite; }
+    @keyframes s0 { 0%, 15% { opacity: 1; } 16%, 100% { opacity: 0; } }
+    @keyframes s1 { 0%, 15% { opacity: 0; } 16%, 65% { opacity: 1; } 66%, 100% { opacity: 0; } }
+    @keyframes s2 { 0%, 65% { opacity: 0; } 66%, 100% { opacity: 1; } }
+    text { font-family: ui-monospace, Consolas, monospace; font-weight: bold; }
+  </style>
+  <defs>
+    <clipPath id="r"><rect width="800" height="200" rx="18"/></clipPath>
+    <pattern id="bricks" width="128" height="48" patternUnits="userSpaceOnUse">
+      <rect width="128" height="48" fill="#2a2722"/>
+      <rect x="2" y="2" width="60" height="20" fill="#3a352d"/><rect x="66" y="2" width="60" height="20" fill="#433d33"/>
+      <rect x="-30" y="26" width="60" height="20" fill="#433d33"/><rect x="34" y="26" width="60" height="20" fill="#3a352d"/><rect x="98" y="26" width="60" height="20" fill="#3a352d"/>
+    </pattern>
+    <g id="rock"><rect x="0" y="11" width="26" height="16" fill="#7d7468"/><rect x="3" y="8" width="20" height="5" fill="#968c7e"/></g>
+    <g id="apple"><rect x="6" y="0" width="3" height="3" fill="#3f9b3a"/><rect x="3" y="3" width="6" height="3" fill="#e5383b"/><rect x="0" y="6" width="12" height="6" fill="#e5383b"/><rect x="3" y="12" width="6" height="3" fill="#e5383b"/></g>
+    <g id="orange"><rect x="6" y="0" width="3" height="3" fill="#3f9b3a"/><rect x="3" y="3" width="6" height="3" fill="#f7931e"/><rect x="0" y="6" width="12" height="6" fill="#f7931e"/><rect x="3" y="12" width="6" height="3" fill="#f7931e"/></g>
+  </defs>
+  <g clip-path="url(#r)">
+    <g class="wall"><rect width="1056" height="168" fill="url(#bricks)"/>
+      <rect x="120" y="0" width="6" height="110" fill="#4f7a2a"/><rect x="380" y="0" width="6" height="90" fill="#4f7a2a"/><rect x="640" y="0" width="6" height="120" fill="#4f7a2a"/><rect x="900" y="0" width="6" height="110" fill="#4f7a2a"/>
+    </g>
+    <rect y="168" width="800" height="32" fill="#4a2f22"/>
+    <rect y="168" width="800" height="5" fill="#4caf37"/>
+    <!-- world scrolls 800px per 4s; obstacles placed to meet the runner (x=70) at 1s and 3s -->
+    <g class="scroll">
+      <use href="#rock" x="210" y="141"/><use href="#rock" x="610" y="141"/>
+      <use href="#rock" x="1010" y="141"/><use href="#rock" x="1410" y="141"/>
+      <g class="eat1"><use href="#apple" x="201" y="84"/></g>
+      <g class="eat2"><use href="#orange" x="601" y="84"/></g>
+      <use href="#apple" x="1001" y="84"/><use href="#orange" x="1401" y="84"/>
+    </g>
+    <g class="runner">
+      <g transform="translate(70 141)">
+        <rect x="6" y="0" width="9" height="3" fill="#3b2416"/><rect x="3" y="3" width="15" height="3" fill="#3b2416"/>
+        <rect x="3" y="6" width="3" height="3" fill="#3b2416"/><rect x="6" y="6" width="9" height="3" fill="#e0a070"/><rect x="15" y="6" width="3" height="3" fill="#1a1a1a"/>
+        <rect x="6" y="9" width="12" height="3" fill="#e0a070"/>
+        <rect x="3" y="12" width="12" height="3" fill="#b5652a"/>
+        <rect x="0" y="15" width="3" height="3" fill="#e0a070"/><rect x="3" y="15" width="12" height="3" fill="#b5652a"/><rect x="15" y="15" width="3" height="3" fill="#e0a070"/>
+        <rect x="3" y="18" width="12" height="3" fill="#b5652a"/>
+        <rect x="3" y="21" width="3" height="3" fill="#b5652a"/><rect x="12" y="21" width="3" height="3" fill="#b5652a"/>
+        <rect x="0" y="24" width="3" height="3" fill="#5a3418"/><rect x="12" y="24" width="3" height="3" fill="#5a3418"/>
+      </g>
+    </g>
+    <text x="16" y="28" fill="#fff" font-size="16" class="s0">00000</text>
+    <text x="16" y="28" fill="#fff" font-size="16" class="s1">00050</text>
+    <text x="16" y="28" fill="#fff" font-size="16" class="s2">00100</text>
+    <text x="76" y="28" fill="#fff" font-size="16">HI 01474</text>
+    <text x="400" y="78" fill="#f5c842" font-size="30" text-anchor="middle">FRUIT RUN</text>
+    <text x="400" y="106" fill="#fff" font-size="14" text-anchor="middle">Jump the rocks, eat the fruit</text>
+    <text x="400" y="132" fill="#c8e6b5" font-size="14" text-anchor="middle">Click to play ▶</text>
+  </g>
+</svg>

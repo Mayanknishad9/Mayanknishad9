@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fruit Run · Mayank Nishad</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0b0c; display: grid; place-items: center; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; }
+  canvas { width: min(96vw, 1000px); aspect-ratio: 4 / 1; border-radius: 18px; image-rendering: pixelated; touch-action: manipulation; cursor: pointer; }
+  a { color: #9be37a; font-size: 13px; margin-top: 12px; display: block; text-align: center; }
+</style>
+</head>
+<body>
+<div>
+  <canvas id="c" width="800" height="200" aria-label="Fruit Run game. Press space or tap to jump."></canvas>
+  <a href="https://github.com/Mayanknishad9">← back to my GitHub</a>
+</div>
+<script>
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+const W = 800, H = 200, GROUND = 141, GRAV = 0.6, JUMP = -11;
+let hi = +(localStorage.getItem('fruitrun-hi') || 0);
+let state, player, rocks, fruits, speed, score, t, spawnIn, fruitIn;
+
+function reset() {
+  player = { x: 70, y: GROUND, vy: 0 };
+  rocks = []; fruits = []; speed = 5; score = 0; t = 0; spawnIn = 60; fruitIn = 90;
+}
+reset(); state = 'title';
+
+// pixel sprite helper: rows of chars, palette map
+function sprite(rows, pal, x, y, s = 3) {
+  rows.forEach((r, j) => [...r].forEach((ch, i) => {
+    if (ch === '.') return;
+    g.fillStyle = pal[ch]; g.fillRect(x + i * s, y + j * s, s, s);
+  }));
+}
+const RUN = [[
+  '..hhh...', '.hhhhh..', '.hsssk..', '..ssss..', '.bbbb...', 'sbbbbs..', '.bbbb...', '.b..b...', 'f...f...'
+], [
+  '..hhh...', '.hhhhh..', '.hsssk..', '..ssss..', '.bbbb...', 'sbbbbs..', '.bbbb...', '..bb....', '.f.f....'
+]];
+const PAL = { h: '#3b2416', s: '#e0a070', k: '#1a1a1a', b: '#b5652a', f: '#5a3418' };
+const FRUITS = [
+  { rows: ['..g.', '.rr.', 'rrrr', 'rrrr', '.rr.'], pal: { g: '#3f9b3a', r: '#e5383b' } },
+  { rows: ['..g.', '.oo.', 'oooo', 'oooo', '.oo.'], pal: { g: '#3f9b3a', o: '#f7931e' } },
+  { rows: ['.g..', '.yy.', 'yy..', 'yy..', '.yyy'], pal: { g: '#3f9b3a', y: '#f5d132' } },
+];
+
+function jump() {
+  if (state !== 'play') { if (state === 'over') reset(); state = 'play'; return; }
+  if (player.y >= GROUND) player.vy = JUMP;
+}
+addEventListener('keydown', e => { if (e.code === 'Space' || e.code === 'ArrowUp') { e.preventDefault(); jump(); } });
+cv.addEventListener('pointerdown', jump);
+
+function drawScene() {
+  // stone wall background
+  g.fillStyle = '#2a2722'; g.fillRect(0, 0, W, H);
+  const off = (t * speed * 0.3) % 64;
+  for (let y = 0; y < GROUND + 27; y += 24) for (let x = -64; x < W + 64; x += 64) {
+    const sx = x - off + ((y / 24) % 2 ? 32 : 0);
+    g.fillStyle = (x / 64 + y / 24) % 3 ? '#3a352d' : '#433d33';
+    g.fillRect(sx + 2, y + 2, 60, 20);
+  }
+  // vines
+  g.fillStyle = '#4f7a2a';
+  for (let x = 120; x < W + 200; x += 260) { const vx = x - (t * speed * 0.3) % 260; g.fillRect(vx, 0, 6, 100); g.fillRect(vx - 6, 30, 6, 6); g.fillRect(vx + 6, 60, 6, 6); }
+  // ground
+  g.fillStyle = '#4caf37'; g.fillRect(0, GROUND + 27, W, 5);
+  g.fillStyle = '#4a2f22'; g.fillRect(0, GROUND + 32, W, H);
+}
+
+function loop() {
+  t++;
+  drawScene();
+  if (state === 'play') {
+    player.vy += GRAV; player.y = Math.min(GROUND, player.y + player.vy);
+    if (--spawnIn <= 0) { rocks.push({ x: W, w: 18 + Math.random() * 14 }); spawnIn = 50 + Math.random() * 60 - speed * 2; }
+    if (--fruitIn <= 0) { fruits.push({ x: W, y: GROUND - 20 - Math.random() * 50, k: Math.floor(Math.random() * 3) }); fruitIn = 80 + Math.random() * 80; }
+    rocks.forEach(r => r.x -= speed); fruits.forEach(f => f.x -= speed);
+    rocks = rocks.filter(r => r.x > -40); fruits = fruits.filter(f => f.x > -20 && !f.eaten);
+    const px = player.x, py = player.y;
+    for (const r of rocks) if (px + 18 > r.x + 3 && px + 4 < r.x + r.w - 3 && py + 27 > GROUND + 27 - 16) {
+      state = 'over'; hi = Math.max(hi, Math.floor(score)); localStorage.setItem('fruitrun-hi', hi);
+    }
+    for (const f of fruits) if (px + 22 > f.x && px < f.x + 12 && py < f.y + 15 && py + 27 > f.y) { f.eaten = true; score += 50; }
+    score += 0.2; speed = 5 + score / 400;
+  }
+  // rocks
+  rocks.forEach(r => { g.fillStyle = '#7d7468'; g.fillRect(r.x, GROUND + 11, r.w, 16); g.fillStyle = '#968c7e'; g.fillRect(r.x + 3, GROUND + 8, r.w - 6, 5); });
+  fruits.forEach(f => sprite(FRUITS[f.k].rows, FRUITS[f.k].pal, f.x, f.y));
+  sprite(RUN[state === 'play' && player.y >= GROUND ? Math.floor(t / 6) % 2 : 0], PAL, player.x, player.y);
+  // HUD
+  g.fillStyle = '#fff'; g.font = 'bold 16px ui-monospace, Consolas, monospace'; g.textAlign = 'left';
+  g.fillText(String(Math.floor(score)).padStart(5, '0') + '  HI ' + String(hi).padStart(5, '0'), 16, 26);
+  g.textAlign = 'center';
+  if (state !== 'play') {
+    g.fillStyle = '#f5c842'; g.font = 'bold 30px ui-monospace, Consolas, monospace';
+    g.fillText(state === 'over' ? 'GAME OVER' : 'FRUIT RUN', W / 2, 78);
+    g.fillStyle = '#fff'; g.font = '14px ui-monospace, Consolas, monospace';
+    g.fillText('Jump the rocks, eat the fruit', W / 2, 106);
+    g.fillStyle = '#c8e6b5';
+    g.fillText(state === 'over' ? 'Press space or tap to try again' : 'Press space or tap to start', W / 2, 132);
+  }
+  requestAnimationFrame(loop);
+}
+loop();
+</script>
+</body>
+</html>

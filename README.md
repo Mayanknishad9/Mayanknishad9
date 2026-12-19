@@ -39,6 +39,9 @@ Active open-source contributor with **6+ merged PRs** to [Keploy](https://github
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Mayanknishad9&show_icons=true&theme=radical)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mayanknishad9&layout=compact&theme=radical)
 
+### 🎮 Fruit Run
+<a href="https://mayanknishad9.github.io/Mayanknishad9/"><img src="docs/fruit-run.svg" alt="Fruit Run: a pixel runner jumps rocks and eats fruit. Click to play the game." width="100%" /></a>
+
 ### 📫 Connect
 - Email: mayankn051@gmail.com
 - LinkedIn: [linkedin.com/in/mayanknishad](https://linkedin.com/in/mayanknishad)
