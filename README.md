@@ -39,8 +39,8 @@ Active open-source contributor with o [Keploy](https://github.com/keploy/keploy)
 | [Portfolio](https://github.com/Mayanknishad9/Portfolio) | Personal portfolio website | HTML, CSS, JS |
 
 ### 📈 Stats & Activity
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Mayanknishad9&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mayanknishad9&layout=compact&theme=radical)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Mayanknishad9&show_icons=true&theme=radical&count_private=true&cache_seconds=14400)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mayanknishad9&layout=compact&theme=radical&cache_seconds=14400)
 
 ### 📫 Connect
 - Email: mayankn051@gmail.com
