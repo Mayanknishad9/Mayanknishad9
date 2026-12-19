@@ -6,6 +6,9 @@
 📧 mayankn051@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/mayanknishad) | 🐙 [GitHub](https://github.com/Mayanknishad9)
 
 ---
+### 🎮 Fruit Run
+<a href="https://mayanknishad9.github.io/Mayanknishad9/"><img src="docs/fruit-run.svg" alt="Fruit Run: a pixel runner jumps rocks and eats fruit. Click to play the game." width="100%" /></a>
+
 
 ### 🚀 About Me
 Working as a **Software Engineering Expert** at xAI / SpacexAI, creating cutting-edge datasets for training and benchmarking large language models (including work on GROK).  
@@ -38,9 +41,6 @@ Active open-source contributor with o [Keploy](https://github.com/keploy/keploy)
 ### 📈 Stats & Activity
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=Mayanknishad9&show_icons=true&theme=radical)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Mayanknishad9&layout=compact&theme=radical)
-
-### 🎮 Fruit Run
-<a href="https://mayanknishad9.github.io/Mayanknishad9/"><img src="docs/fruit-run.svg" alt="Fruit Run: a pixel runner jumps rocks and eats fruit. Click to play the game." width="100%" /></a>
 
 ### 📫 Connect
 - Email: mayankn051@gmail.com
