@@ -8,12 +8,12 @@
 ---
 
 ### 🚀 About Me
-Working as a **Software Engineering Expert (AI Tutor)** at xAI / SpacexAI, creating cutting-edge datasets for training and benchmarking large language models (including work on GROK).  
-Active open-source contributor with **6+ merged PRs** to [Keploy](https://github.com/keploy/keploy) (API testing platform). Passionate about building scalable full-stack solutions, DevOps, CI/CD, and high-quality code.
+Working as a **Software Engineering Expert** at xAI / SpacexAI, creating cutting-edge datasets for training and benchmarking large language models (including work on GROK).  
+Active open-source contributor with o [Keploy](https://github.com/keploy/keploy) (API testing platform). Passionate about building scalable full-stack solutions, DevOps, CI/CD, and high-quality code.
 
 ### 💼 Experience
 - **Software Engineering Expert** | xAI (SpacexAI) | May 2026 – Present  
-  AI Tutor - Software Engineering (Expert). Training and improving large language models.
+  Software Engineering (Expert). Training and improving large language models.
 - **Software Engineering Intern** | Infosys Springboard | Sept 2025 – Dec 2025  
   Built **FraudGuard BFSI** – real-time fraud detection POC using Python + React. Microservices, <100ms latency with ONNX Runtime, full-stack dashboard.
 - **Frontend Developer Intern** | Edunet Foundation | Aug 2025 – Sept 2025  
