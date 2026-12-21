@@ -33,7 +33,7 @@ Active open-source contributor with o [Keploy](https://github.com/keploy/keploy)
     <img
       src="https://holopin.me/mayanknishad9"
       alt="Mayank's Holopin Badges"
-      width="710"
+      width="910"
     />
   </a>
 </p>
