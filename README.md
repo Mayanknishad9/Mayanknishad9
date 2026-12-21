@@ -12,7 +12,7 @@
 
 ### 🚀 About Me
 Working as a **Software Engineering Expert** at xAI / SpacexAI, creating cutting-edge datasets for training and benchmarking large language models (including work on GROK).  
-Active open-source contributor with o [Keploy](https://github.com/keploy/keploy) (API testing platform). Passionate about building scalable full-stack solutions, DevOps, CI/CD, and high-quality code.
+Active open-source contributor with o [Keploy](https://github.com/keploy/keploy) , [Meshery](https://github.com/meshery/meshery), [Dapr](https://github.com/dapr/docs), [Cloudflare](https://github.com/cloudflare/cloudflare-docs). Passionate about building scalable full-stack solutions, DevOps, CI/CD, and high-quality code.
 
 
 
