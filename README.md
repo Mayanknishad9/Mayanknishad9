@@ -28,12 +28,15 @@ Active open-source contributor with o [Keploy](https://github.com/keploy/keploy)
   </a>
 </p>
 
-<p align="left">
+<p align="center">
   <a href="https://holopin.io/@mayanknishad9" target="_blank">
-    <img src="https://holopin.me" alt="An image of @mayanknishad9's Holopin badges, which is a link to view their full Holopin profile" />
+    <img
+      src="https://holopin.me/mayanknishad9"
+      alt="Mayank's Holopin Badges"
+      width="710"
+    />
   </a>
 </p>
-[![An image of @mayanknishad9's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/mayanknishad9)](https://holopin.io/@mayanknishad9)
 
 
 
