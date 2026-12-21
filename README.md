@@ -16,21 +16,29 @@ Active open-source contributor with o [Keploy](https://github.com/keploy/keploy)
 
 
 
-<p align="left">
-  <a href="https://credsverse.com/credentials/dfb90bd4-7812-4daf-a5ec-461db945a044?preview=1" target="_blank">
-    <img src="https://cdn.certifier.io/c00d002e-6489-41f5-a201-15a1437b175a/credentials/01mabrm7cq8cw135ne9tkbbhsb/designs/01mabrg1v63s0rpx88pahd3fp0/-FKTPn7T_X.png" alt="Hacktoberfest 2025 Supercontributor" width="270" style="vertical-align: middle;"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://cloud.layer5.io/user/9449e42c-2f40-4fff-89cb-53e3bd0206f6?tab=badges&badge=certified-meshery-contributor" target="_blank">
-    <img src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" alt="Certified Meshery Contributor" width="250" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://cloud.layer5.io/user/9449e42c-2f40-4fff-89cb-53e3bd0206f6?tab=badges&badge=need-for-speed" target="_blank">
-    <img src="https://badges.layer5.io/assets/badges/need-for-speed/need-for-speed.png" alt="Need for Speed" width="250" />
-  </a>
-</p>
 
-[![An image of @mayanknishad9's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/mayanknishad9)](https://holopin.io/@mayanknishad9)
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://credsverse.com/credentials/dfb90bd4-7812-4daf-a5ec-461db945a044?preview=1" target="_blank">
+        <img src="https://cdn.certifier.io/c00d002e-6489-41f5-a201-15a1437b175a/credentials/01mabrm7cq8cw135ne9tkbbhsb/designs/01mabrg1v63s0rpx88pahd3fp0/-FKTPn7T_X.png" width="270" alt="Hacktoberfest Supercontributor"/>
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://cloud.layer5.io/user/9449e42c-2f40-4fff-89cb-53e3bd0206f6?tab=badges&badge=certified-meshery-contributor" target="_blank">
+        <img src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" width="250" alt="Certified Meshery Contributor"/>
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://cloud.layer5.io/user/9449e42c-2f40-4fff-89cb-53e3bd0206f6?tab=badges&badge=need-for-speed" target="_blank">
+        <img src="https://badges.layer5.io/assets/badges/need-for-speed/need-for-speed.png" width="250" alt="Need for Speed"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+[![Mayank's Holopin Badges](https://holopin.me/mayanknishad9)](https://holopin.io/@mayanknishad9)
+
 
 
 
