@@ -14,6 +14,27 @@
 Working as a **Software Engineering Expert** at xAI / SpacexAI, creating cutting-edge datasets for training and benchmarking large language models (including work on GROK).  
 Active open-source contributor with o [Keploy](https://github.com/keploy/keploy) (API testing platform). Passionate about building scalable full-stack solutions, DevOps, CI/CD, and high-quality code.
 
+<p align="left">
+  <a href="https://credsverse.com" target="_blank">
+    <img src="https://certifier.io" alt="Hacktoberfest 2025: Supercontributor" width="165" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://layer5.io" target="_blank">
+    <img src="https://layer5.io" alt="Certified Meshery Contributor" width="140" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://layer5.io" target="_blank">
+    <img src="https://layer5.io" alt="Need for Speed" width="140" />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://holopin.io/@mayanknishad9" target="_blank">
+    <img src="https://holopin.me" alt="An image of @mayanknishad9's Holopin badges, which is a link to view their full Holopin profile" />
+  </a>
+</p>
+
+
 ### 💼 Experience
 - **Software Engineering Expert** | xAI (SpacexAI) | May 2026 – Present  
   Software Engineering (Expert). Training and improving large language models.
