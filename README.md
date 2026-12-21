@@ -9,6 +9,9 @@
 ### 🎮 Fruit Run
 <a href="https://mayanknishad9.github.io/Mayanknishad9/"><img src="docs/fruit-run.svg" alt="Fruit Run: a pixel runner jumps rocks and eats fruit. Click to play the game." width="100%" /></a>
 
+<a href="https://credsverse.com/credentials/dfb90bd4-7812-4daf-a5ec-461db945a044?preview=1">
+  <img alt="Hacktoberfest 2025: Supercontributor" src="https://cdn.certifier.io/c00d002e-6489-41f5-a201-15a1437b175a/credentials/01mabrm7cq8cw135ne9tkbbhsb/designs/01mabrg1v63s0rpx88pahd3fp0/-FKTPn7T_X.png" />
+</a>
 
 ### 🚀 About Me
 Working as a **Software Engineering Expert** at xAI / SpacexAI, creating cutting-edge datasets for training and benchmarking large language models (including work on GROK).  
