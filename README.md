@@ -16,7 +16,7 @@ Active open-source contributor with o [Keploy](https://github.com/keploy/keploy)
 
 <p align="left">
   <a href="https://credsverse.com" target="_blank">
-    <img src="https://certifier.io" alt="Hacktoberfest 2025: Supercontributor" width="165" />
+    <img src="https://credsverse.com/credentials/dfb90bd4-7812-4daf-a5ec-461db945a044?preview=1" alt="Hacktoberfest 2025: Supercontributor" width="165" />
   </a>
   &nbsp;&nbsp;
   <a href="https://layer5.io" target="_blank">
