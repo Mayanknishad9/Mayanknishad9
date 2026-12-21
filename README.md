@@ -24,7 +24,7 @@ Active open-source contributor with o [Keploy](https://github.com/keploy/keploy)
       src="https://cdn.certifier.io/c00d002e-6489-41f5-a201-15a1437b175a/credentials/01mabrm7cq8cw135ne9tkbbhsb/designs/01mabrg1v63s0rpx88pahd3fp0/-FKTPn7T_X.png"
       alt="Hacktoberfest 2025 Supercontributor"
       width="270"
-      style="position: relative; top: -35px;"
+      style="position: relative; top: -55px;"
     />
   </a>
   &nbsp;&nbsp;
