@@ -18,7 +18,7 @@ Active open-source contributor with o [Keploy](https://github.com/keploy/keploy)
 
 <p align="left">
   <a href="https://credsverse.com/credentials/dfb90bd4-7812-4daf-a5ec-461db945a044?preview=1" target="_blank">
-    <img src="https://cdn.certifier.io/c00d002e-6489-41f5-a201-15a1437b175a/credentials/01mabrm7cq8cw135ne9tkbbhsb/designs/01mabrg1v63s0rpx88pahd3fp0/-FKTPn7T_X.png" alt="Hacktoberfest 2025 Supercontributor" width="270"/>
+    <img src="https://cdn.certifier.io/c00d002e-6489-41f5-a201-15a1437b175a/credentials/01mabrm7cq8cw135ne9tkbbhsb/designs/01mabrg1v63s0rpx88pahd3fp0/-FKTPn7T_X.png" alt="Hacktoberfest 2025 Supercontributor" width="270" style="vertical-align: middle;"/>
   </a>
   &nbsp;&nbsp;
   <a href="https://cloud.layer5.io/user/9449e42c-2f40-4fff-89cb-53e3bd0206f6?tab=badges&badge=certified-meshery-contributor" target="_blank">
