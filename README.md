@@ -3,7 +3,7 @@
 **Software Engineering Expert @ xAI (SpacexAI)** | Active Open Source Contributor | B.Tech CSE (Data Science) @ Manipal University Jaipur
 
 📍 Lucknow, Uttar Pradesh, India  
-📧 mayankn051@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/mayanknishad) | 🐙 [GitHub](https://github.com/Mayanknishad9)
+📧 mayankn051@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/mayanknishad) | 🐙 [GitHub](https://github.com/Mayanknishad9) | [Portfolio](https://mayanknishad.me/)
 
 ---
 ### 🎮 Fruit Run
