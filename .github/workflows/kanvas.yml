@@ -43,4 +43,5 @@ jobs:
           mesheryToken: ${{ secrets.MESHERY_TOKEN }}
           prNumber: ${{ env.PULL_NO }}
           application_type: Kubernetes Manifest
+          designID: da5c6f25-5559-4dcb-a630-5aad47aef668
           filePath: ${{ inputs.fileName == '' && 'k8s/nginx.yaml' || inputs.fileName }}
